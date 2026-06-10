@@ -15,7 +15,6 @@ import org.springframework.web.bind.annotation.RestController;
 
 import com.example.model.Admin;
 import com.example.model.Doctor;
-
 import com.example.model.Notification;
 import com.example.model.Patient;
 import com.example.model.SystemLog;
