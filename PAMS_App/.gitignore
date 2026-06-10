@@ -32,3 +32,10 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Custom ignores for logs and maven wrapper
+/logs/
+*.log
+.mvn/
+mvnw
+mvnw.cmd
